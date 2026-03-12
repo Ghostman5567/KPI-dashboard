@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics | Visual Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <i class='bx bxs-dashboard'></i> <span>SAY-KPI</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html" class="nav-link"><i class='bx bxs-grid-alt'></i> Dashboard</a></li>
+                <li><a href="analytics.html" class="nav-link active"><i class='bx bxs-bar-chart-alt-2'></i>
+                        Analytics</a></li>
+                <li><a href="reports.html" class="nav-link"><i class='bx bxs-report'></i> Reports</a></li>
+            </ul>
+        </nav>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="search-bar">
+                <i class='bx bx-search'></i>
+                <input type="text" placeholder="Search analytics...">
+            </div>
+            <div class="user-profile">
+                <div class="notifications">
+                    <i class='bx bx-moon' id="themeToggle"
+                        style="font-size: 1.2rem; cursor: pointer; margin-right: 15px;"></i>
+                    <i class='bx bx-bell' style="font-size: 1.2rem; cursor: pointer;"></i>
+                </div>
+                <div class="user-avatar">AD</div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content bento-grid">
+            <!-- Row 1: Map (2x2) & Radar (2x2) -->
+            <div class="card widget-map">
+                <div
+                    style="padding: 1rem; position: absolute; top: 0; left: 0; width: 100%; display: flex; justify-content: space-between;">
+                    <h3 class="kpi-title">Global Connectivity</h3>
+                    <span style="font-size: 0.8rem; color: var(--accent);">Live Data <i class='bx bxs-circle'
+                            style="font-size: 6px;"></i></span>
+                </div>
+                <canvas id="mapCanvas" style="width: 100%; height: 100%; margin-top: 1rem;"></canvas>
+            </div>
+
+            <div class="card widget-radar">
+                <h3 class="kpi-title" style="position: absolute; top: 1rem; left: 1rem;">Department Performance</h3>
+                <canvas id="radarCanvas" style="width: 100%; height: 100%; padding: 10px;"></canvas>
+            </div>
+
+            <!-- Row 2: Target (1x1), Simple KPI (1x1), Spline (2x1) -->
+            <div class="card widget-target">
+                <h3 class="kpi-title" style="position: absolute; top: 1rem; left: 1rem;">Monthly Goal</h3>
+                <canvas id="targetCanvas" style="width: 100%; height: 100%; padding: 10px;"></canvas>
+                <div style="text-align: center; color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
+                    $42,000 / $50,000
+                </div>
+            </div>
+
+            <div class="card"
+                style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1rem;">
+                <div
+                    style="width: 60px; height: 60px; border-radius: 50%; background: rgba(0, 242, 254, 0.1); display: flex; justify-content: center; align-items: center;">
+                    <i class='bx bx-wallet' style="font-size: 1.8rem; color: var(--accent);"></i>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 1.5rem; font-weight: bold;">$14,200</div>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Avg. Wallet Balance</div>
+                </div>
+            </div>
+
+            <div class="card widget-wide" style="position: relative;">
+                <h3 class="kpi-title" style="position: absolute; top: 1rem; left: 1rem;">Financial Growth</h3>
+                <canvas id="splineCanvas" style="width: 100%; height: 100%;"></canvas>
+            </div>
+
+        </main>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

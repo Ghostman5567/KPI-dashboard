@@ -1,0 +1,77 @@
+[
+  {
+    "kpis": [
+      {
+        "id": "total-revenue",
+        "label": "Total Revenue",
+        "value": 1475526,
+        "prefix": "$",
+        "trend": "+12%",
+        "color": "#4facfe"
+      },
+      {
+        "id": "active-users",
+        "label": "Active Users",
+        "value": 1280260,
+        "prefix": "",
+        "trend": "+5%",
+        "color": "#00f2fe"
+      },
+      {
+        "id": "new-signups",
+        "label": "New Signups",
+        "value": 450,
+        "prefix": "+",
+        "trend": "+22%",
+        "color": "#ff0844"
+      },
+      {
+        "id": "avg-session",
+        "label": "Avg. Session",
+        "value": 12.5,
+        "suffix": "m",
+        "trend": "-2%",
+        "color": "#f9d423"
+      }
+    ],
+    "charts": {
+      "revenue_trend": [
+        1200,
+        1350,
+        1250,
+        1420,
+        1600,
+        1550,
+        1700,
+        1800
+      ],
+      "user_distribution": [
+        30,
+        20,
+        15,
+        35
+      ],
+      "regions": [
+        {
+          "name": "USA",
+          "users": 520000
+        },
+        {
+          "name": "China",
+          "users": 240000
+        },
+        {
+          "name": "UK",
+          "users": 180000
+        }
+      ]
+    }
+  },
+  {
+    "userName": "Test User",
+    "userEmail": "test@example.com",
+    "userRole": "Tester",
+    "userDepartment": "QA",
+    "createdAt": "2026-02-07T09:00:05.229Z"
+  }
+]
